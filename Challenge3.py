@@ -5,8 +5,8 @@ from machine import Pin
 from umqtt.robust import MQTTClient
 
 # Wi-Fi network credentials
-WIFI_SSID = "IOT"
-WIFI_PASSWORD = "EaglesFly1"
+WIFI_SSID = ""
+WIFI_PASSWORD = ""
 
 # Public MQTT broker settings
 MQTT_BROKER = "broker.hivemq.com"
@@ -22,7 +22,7 @@ TOPIC_COMMAND = b"wyohack/" + USER_ID.encode() + b"/led/command"
 TOPIC_STATUS = b"wyohack/" + USER_ID.encode() + b"/led/status"
 
 # GPIO pin connected to the external LED
-LED_PIN = 5
+LED_PIN = 2
 
 # Configure the LED pin as a digital output
 led = Pin(LED_PIN, Pin.OUT)
